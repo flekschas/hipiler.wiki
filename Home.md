@@ -1,0 +1,1 @@
+This wiki contains instructions on how to use HiPiler to its fullest.
