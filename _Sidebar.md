@@ -4,12 +4,16 @@
 * [Interface](Home#interface)
 * [Keyboard shortcuts](Home#keyboard-shortcuts)
 
-**[Importing Data](Importing-data)**
-* [Config file](Importing-data#config-file)
-* [Jupyter notebook](Importing-data#jupyter-notebook)
+**[Data](Data)**
+* [Config file](Data#config-file)
+* [Import](Data#import)
+* [Export](Data#export)
+* [Jupyter notebook](Data#jupyter-notebook)
 
 **[Workflows](Workflows)**
-* [Loops](Common-Tasks#loops)
-* [Structural Variations](Common-Tasks#sv)
-* [Telomeres](Common-Tasks#telomeres)
-* [Enhancer-Promotor Units](Common-Tasks#enhancer-promotor-units)
+* [Loops](Workflows#loops)
+* [Structural Variations](Workflows#sv)
+* [Telomeres](Workflows#telomeres)
+* [Enhancer-Promotor Units](Workflows#enhancer-promotor-units)
+
+**[FAQ](FAQ)**
