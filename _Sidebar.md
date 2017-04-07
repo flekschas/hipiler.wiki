@@ -1,6 +1,6 @@
 **[Home](Home)**
 * [Local setup](Home#local-setup)
-* [Interface](Home#interface)
+* [The Interface](Home#the-interface)
 * [Keyboard shortcuts](Home#keyboard-shortcuts)
 
 **[Data](Data)**
