@@ -1,6 +1,5 @@
 **[Home](Home)**
-* [Demo](Home#demo)
-* [Running locally](Home#running-locally)
+* [Setup locally](Home#setup-locally)
 * [Interface](Home#interface)
 * [Keyboard shortcuts](Home#keyboard-shortcuts)
 
