@@ -163,7 +163,7 @@ The table below describes the additional functionality that can be triggered wit
 | Short cut       | Action                                                        |
 |-----------------|---------------------------------------------------------------|
 | CMD + Z         | Undo                                                          |
-| CMD + Z + Shift | Redo                                                          |
+| CMD + Y         | Redo                                                          |
 | C               | Toggle between the average and variance cover display.        |
 | D               | Toggle the visibility of the details panel on the right.      |
 | S               | Toggle between the rectangular lasso and the swipe selection. |
