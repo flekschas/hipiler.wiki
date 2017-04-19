@@ -9,10 +9,10 @@
 * [Export](Data#export)
 * [Jupyter notebook](Data#jupyter-notebook)
 
-**[Workflows](Workflows)**
-* [Loops](Workflows#loops)
-* [Structural Variations](Workflows#sv)
-* [Telomeres](Workflows#telomeres)
-* [Enhancer-Promotor Units](Workflows#enhancer-promotor-units)
+**[Usage Scenarios](Usage-Scenarios)**
+* [Loops](Usage-Scenarios#loops)
+* [Structural Variations](Usage-Scenarios#sv)
+* [Telomeres](Usage-Scenarios#telomeres)
+* [Enhancer-Promotor Units](Usage-Scenarios#enhancer-promotor-units)
 
 **[FAQ](FAQ)**
