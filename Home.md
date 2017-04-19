@@ -162,10 +162,12 @@ The table below describes the additional functionality that can be triggered wit
 
 | Short cut       | Action                                                        |
 |-----------------|---------------------------------------------------------------|
-| CMD + Z         | Undo                                                          |
-| CMD + Y         | Redo                                                          |
+| _ESC_           | Exit / reject dialog, error notification                      |
+| _ENTER_         | Accept / resolve dialog                                       |
+| _CMD_ + Z       | Undo                                                          |
+| _CMD_ + Y       | Redo                                                          |
 | C               | Toggle between the average and variance cover display.        |
-| D               | Toggle the visibility of the details panel on the right.      |
+| D               | Toggle the visibility of the details view aside.              |
 | S               | Toggle between the rectangular lasso and the swipe selection. |
 | X               | Toggle between the collapsed and expanded snippet menu.       |
 | Z               | Enable snippet view navigation (i.e., pan and zoom).          |
