@@ -1,4 +1,4 @@
-This page describes example workflows on how to analyze the following types of features in contact maps.
+This page describes usage scenarios on how to analyze the following types of features in Hi-C contact maps.
 
 # Loops
 
