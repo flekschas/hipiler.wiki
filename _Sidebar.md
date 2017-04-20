@@ -1,4 +1,4 @@
-**[Home](Home)**
+**[Getting Started](Home)**
 * [Local setup](Home#local-setup)
 * [The Interface](Home#the-interface)
 * [Keyboard shortcuts](Home#keyboard-shortcuts)
