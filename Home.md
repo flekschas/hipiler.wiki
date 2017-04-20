@@ -1,6 +1,6 @@
 This page describes how you can set up HiPiler locally, explains the functionality of the interface, and provides a cheat sheet for nifty keyboard shortcuts that help you to be more productive.
 
-**Demo:** _Coming soon_
+**Demo:** https://flekschas.github.io/hipiler/
 
 **Video:** _Coming soon_ 
 
