@@ -1,7 +1,5 @@
 This page describes how you can set up HiPiler locally, explains the functionality of the interface, and provides a cheat sheet for nifty keyboard shortcuts that help you to be more productive.
 
-If you want to just right into HiPiler please follow the link below to the demo page.
-
 **Demo:** _Coming soon_
 
 **Video:** _Coming soon_ 
