@@ -20,8 +20,4 @@
 
 * **No, seriously! 😑 How can I find those Easter eggs? You have to help me out.**
 
-  There wouldn't be any fun in telling you about them.
-
-* **Are the main developer's two personalities talking to each other here? 😬**
-
-  Maybe!
+  Would there be any fun in telling you about them?
