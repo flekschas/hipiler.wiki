@@ -1,13 +1,13 @@
 **[Getting Started](Home)**
-* [Local setup](Home#local-setup)
+* [Local Setup](Home#local-setup)
 * [The Interface](Home#the-interface)
-* [Keyboard shortcuts](Home#keyboard-shortcuts)
+* [Keyboard Shortcuts](Home#keyboard-shortcuts)
 
 **[Data](Data)**
 * [Config file](Data#config-file)
 * [Import](Data#import)
 * [Export](Data#export)
-* [Jupyter notebook](Data#jupyter-notebook)
+* [Jupyter Notebook Integration](Data#jupyter-notebook-integration)
 
 **[Usage Scenarios](Usage-Scenarios)**
 * [Loops](Usage-Scenarios#loops)
