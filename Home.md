@@ -8,7 +8,7 @@ This page describes how you can set up HiPiler locally, explains the functionali
 
 In order to run HiPiler on your own data all you need is a running instance of the HiPiler or HiGlass server. The server needs to be loaded with a Hi-C contact map and a corresponding chromosome size definition file.
 
-Having [configured](Data#config-file) HiPiler with your local server, you can directly drop the configuration files into the [public instance]() of HiPiler as the interface is executed locally on your browser and only communicates with the server specified in your config file. (For more infos on how to configure HiPiler please go to [Data > Config File](Data#config-file)
+Having [configured](Data#config-file) HiPiler with your local server, you can directly drop the configuration files into the [public instance](https://flekschas.github.io/hipiler/) of HiPiler as the interface is executed locally on your browser and only communicates with the server specified in your config file. (For more infos on how to configure HiPiler please go to [Data > Config File](Data#config-file)
 
 If you want to compile the frontend application yourself please follow the instructions below:
 
@@ -18,7 +18,7 @@ npm run update
 npm run build
 ```
 
-The first step fetches the source code, the second step loads third-party libraries and the documentation, and the last step compiles HiPiler. The final build is located in `/dist`. Open `index.html` to run HiPiler. You might need to have a local web server running.
+The first step fetches the source code, the second step loads third-party libraries and the documentation, and the last step compiles HiPiler. The final build is located in `/dist`. Open `index.html` to run HiPiler. You need to have a local web server running or start the developmental server with ```$ npm start``` and open [localhost:9000](http://localhost:9000).
 
 # The Interface
 
