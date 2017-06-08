@@ -2,7 +2,7 @@ This page describes how you can set up HiPiler locally, explains the functionali
 
 **Demo:** https://flekschas.github.io/hipiler/
 
-**Video:** _Coming soon_ 
+**Video:** https://youtu.be/qoLqje5OYKg
 
 # Local setup
 
