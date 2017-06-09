@@ -2,7 +2,7 @@ This page describes usage scenarios on how to analyze the following types of fea
 
 # Loops
 
-**Demo**: Go to the [public demo](https://flekschas.github.io/hipiler/) and select _Rao et al. (2014) GM12878 Mbol 1KB MRes Chr22 Loops_ from the list of _predefined configs_.
+**Demo**: Go to the [public demo](https://flekschas.github.io/hipiler/) and select _Loops in chromosome 22 of GM12878_ from the list of _predefined configs_.
 
 **Instructions**: _Coming soon_
 
@@ -12,7 +12,9 @@ _Coming soon_
 
 # Telomeres
 
-_Coming soon_
+**Demo**: Go to the [public demo](https://flekschas.github.io/hipiler/) and select _Telomere contacts of GM2878_ or _Telomere contacts of GM12878 vs K562_ from the list of _predefined configs_.
+
+**Instructions**: _Coming soon_
 
 # Enhancer-Promotor Units
 
