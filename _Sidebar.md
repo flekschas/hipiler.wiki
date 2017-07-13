@@ -11,7 +11,7 @@
 
 **[Usage Scenarios](Usage-Scenarios)**
 * [Loops](Usage-Scenarios#loops)
-* [Structural Variations](Usage-Scenarios#sv)
+* [Structural Variations](Usage-Scenarios#structural-variations)
 * [Telomeres](Usage-Scenarios#telomeres)
 * [Enhancer-Promotor Units](Usage-Scenarios#enhancer-promotor-units)
 
