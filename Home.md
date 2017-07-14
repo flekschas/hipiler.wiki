@@ -1,4 +1,4 @@
-This page describes how you can set up HiPiler locally, explains the functionality of the interface, and provides a cheat sheet for nifty keyboard shortcuts that help you to be more productive.
+This page describes how you can set up HiPiler locally, explains the functionality of the interface, and provides a cheat sheet for nifty keyboard shortcuts that make you more productive. I recommend watching the [video](https://youtu.be/qoLqje5OYKg) and then playing around with the [examples on the public instance](https://flekschas.github.io/hipiler/) before you set up everything locally.
 
 **Demo:** https://flekschas.github.io/hipiler/
 
@@ -8,7 +8,7 @@ This page describes how you can set up HiPiler locally, explains the functionali
 
 In order to run HiPiler on with own data all you need is a running instance of the [HiGlass server](https://github.com/hms-dbmi/higlass-server). The server needs to have imported a Hi-C contact map and a corresponding chromosome size definition file of the Hi-C map's coordinate system.
 
-Having [configured](Data#config-file) HiPiler with your local server, you can directly drop the configuration files into the [public instance](https://flekschas.github.io/hipiler/) of HiPiler as the interface is executed locally on your browser and only communicates with the server specified in your config file. (For more infos on how to configure HiPiler please go to [Data > Config File](Data#config-file)
+Having [configured](Data#config-file) HiPiler with your local server, you can drag-and-drop a configuration file into the [public instance](https://flekschas.github.io/hipiler/) of HiPiler as the front-end application is running locally on your browser and only communicates with the server specified in your config file. (For more infos on how to configure HiPiler please go to [Data > Config File](Data#config-file)
 
 If you want to compile the frontend application yourself please follow the instructions below:
 
