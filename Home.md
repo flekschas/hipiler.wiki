@@ -6,7 +6,7 @@ This page describes how you can set up HiPiler locally, explains the functionali
 
 # Local setup
 
-In order to run HiPiler on your own data all you need is a running instance of the HiPiler or HiGlass server. The server needs to be loaded with a Hi-C contact map and a corresponding chromosome size definition file.
+In order to run HiPiler on with own data all you need is a running instance of the [HiGlass server](https://github.com/hms-dbmi/higlass-server). The server needs to have imported a Hi-C contact map and a corresponding chromosome size definition file of the Hi-C map's coordinate system.
 
 Having [configured](Data#config-file) HiPiler with your local server, you can directly drop the configuration files into the [public instance](https://flekschas.github.io/hipiler/) of HiPiler as the interface is executed locally on your browser and only communicates with the server specified in your config file. (For more infos on how to configure HiPiler please go to [Data > Config File](Data#config-file)
 
