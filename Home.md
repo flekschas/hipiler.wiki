@@ -129,7 +129,7 @@ The table below describes the additional functionality that can be triggered wit
     <td>All piles will be dispersed.</td>
   </tr>
   <tr>
-    <td rowspan="4">Style</td>
+    <td rowspan="5">Style</td>
     <td>Cover mode</td>
     <td>Change the display mode to average (mean of all snippets on a pile) or variance (standard deviation of all snippets on a pile). The variance cover is visualized in an orange color map to differentiate from the average cover.</td>
   </tr>
