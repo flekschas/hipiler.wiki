@@ -166,6 +166,7 @@ The table below describes the additional functionality that can be triggered wit
 | _CMD_ + Y       | Redo                                                                      |
 | C               | Toggle between the average and variance cover display.                    |
 | D               | Toggle the visibility of the details view aside.                          |
+| L               | Toggle log transform of snippets.                                         |
 | S               | Toggle between the rectangular lasso and the swipe selection.             |
 | X               | Toggle between the collapsed and expanded snippet menu.                   |
 | Z               | Enable snippet view navigation (i.e., pan and zoom).                      |
