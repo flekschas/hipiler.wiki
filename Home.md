@@ -138,6 +138,10 @@ The table below describes the additional functionality that can be triggered wit
     <td>Visualize bins (i.e., pixel of the matrix) that have been filtered out by [Cooler](https://github.com/mirnylab/cooler) with a light blue. Normally filtered out bins are displayed in white and not distinguishable from bins without a signal.</td>
   </tr>
   <tr>
+    <td>Log transform</td>
+    <td>Log transforms the normalized bin values.</td>
+  </tr>
+  <tr>
     <td>Frame encoding</td>
     <td>Choose a numerical attribute to be visualized via the frame of snippets. Thicker and darker frames indicate higher values.</td>
   </tr>
