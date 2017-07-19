@@ -9,9 +9,12 @@ This is an example for the snippet configuration:
 ```
 {
   "fgm": {
-    "fragmentsServer": "//34.199.119.21/api/v1/",
+    "fragmentsServer": "//34.199.119.21",
     "fragmentsPrecision": 2,
     "fragmentsDims": 22,
+    "fragmentsPadding": 0,
+    "fragmentsNoCache": false,
+    "fragmentsNoBalance": false,
     "fragments": [
       ["chrom1", "start1", "end1", "strand1", "chrom2", "start2", "end2", "strand2", "dataset", "zoomOutLevel", "size", "distance-to-diagonal", "noise", "_groupA", , "_groupB"],
       ["22", 17395000, 17400000, "coding", "22", 17535000, 17540000, "coding", "CQMd6V_cRw6iCI_-Unl3PQ", 3, 25000000, 135000, 0.21559968240959723, 1, 1],
@@ -26,27 +29,30 @@ This is an example for the snippet configuration:
 
 The parameters are defined as follows:
 
-* fragmentsServer: URL to a [HiGlass server](https://github.com/hms-dbmi/higlass-server) or [HiPiler server](https://github.com/flekschas/hipiler-server)
-* fragmentsPrecision: Float precision of the raw matrix snippets to be returned by the server
+* fragmentsServer: URL to a [HiGlass server](https://github.com/hms-dbmi/higlass-server)
+* fragmentsPrecision [_optional_; default: `2`]: Float precision of the raw matrix snippets to be returned by the server
 * fragmentsDims: Pixel dimension of the matrix snippets to be returned by the server. Since HiPiler currently only supports squared snippets only one dimension is needed.
+* fragmentsPadding [_optional_; default: `0`]: Number of bins used for padding. This only matters when loading domains.
+* fragmentsNoCache [_optional_; default: `false`]: If `true` disables loading snippets from cache. Good for testing.
+* fragmentsNoBalance [_optional_; default: `false`]: If `true` disables Cooler's balancing.
 * fragments: [BEDPE](https://bedtools.readthedocs.io/en/latest/content/general-usage.html#bedpe-format)-like table of snippet locations. For details see below.
 
 ### BEDPE-like table
 
 Like a simple spreadsheet, the first row of the BEDPE-like location table contains the header. The following columns are required by HiPiler. Examples are in brackets
 
-* chrom1 [_str_, e.g.: 'chr1']
+* chrom1 [_str_, e.g.: 'chr1' or '1']
 * start1 [_int_, e.g.: 0]
 * end1 [_int_, e.g.: 0]
-* strand1 [_str_, e.g.: 'coding' or else]
+* strand1 [_str_, _optional_, e.g.: '-', 'minus', 'noncoding', or 'non-coding' for the minus strand; otherwise plus strand is assumed]
 * chrom2 (like `chrom1`)
 * start2 (like `start1`)
 * end2 (like `end1`)
-* strand2 (like `stand1`)
+* strand2 (like `stand1`, _optional_)
 * dataset [_str_, e.g.: 'CQMd6V_cRw6iCI_-Unl3PQ']
-* zoomOutLevel [_int_, e.g.: 0]
+* zoomoutlevel [_int_, e.g.: 0]
 
-The `dataset` is the UUID of the Hi-C map where the locations should be extracted. `zoomOutLevel` at which zoom level the snippets should be extracted, where 0 means maximally zoomed it.
+The `dataset` is the UUID of the Hi-C map where the locations should be extracted. `zoomoutlevel` at which zoom level the snippets should be extracted, i.e., 2^zoomoutlevel * base resolution, e.g., for zoomoutlevel 3 with base resolution 1KB: 2^3 = 8 and 8 * 1KB = 8KB.
 
 Additionally, an unlimited number of extra columns can be appended to load categorical and ordinal attributes for exploration. Ordinal attributes just need to specified by a unique name, e.g., size, distance-to-diagonal, and noise. They appear as measure for arrangement of snippets in HiPiler. Categorical attributes need must be prefixed with an underscore (_), e.g., _groupA and _groupB. They appear as grouping options in HiPiler.
 
