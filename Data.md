@@ -15,6 +15,8 @@ This is an example for the snippet configuration:
     "fragmentsPadding": 0,
     "fragmentsNoCache": false,
     "fragmentsNoBalance": false,
+    "fragmentsPercentile": 99,
+    "fragmentsIgnoreDiags": 1,
     "fragments": [
       ["chrom1", "start1", "end1", "strand1", "chrom2", "start2", "end2", "strand2", "dataset", "zoomOutLevel", "size", "distance-to-diagonal", "noise", "_groupA", , "_groupB"],
       ["22", 17395000, 17400000, "coding", "22", 17535000, 17540000, "coding", "CQMd6V_cRw6iCI_-Unl3PQ", 3, 25000000, 135000, 0.21559968240959723, 1, 1],
@@ -29,28 +31,30 @@ This is an example for the snippet configuration:
 
 The parameters are defined as follows:
 
-* fragmentsServer: URL to a [HiGlass server](https://github.com/hms-dbmi/higlass-server)
-* fragmentsPrecision [_optional_; default: `2`]: Float precision of the raw matrix snippets to be returned by the server
-* fragmentsDims: Pixel dimension of the matrix snippets to be returned by the server. Since HiPiler currently only supports squared snippets only one dimension is needed.
-* fragmentsPadding [_optional_; default: `0`]: Number of bins used for padding. This only matters when loading domains.
-* fragmentsNoCache [_optional_; default: `false`]: If `true` disables loading snippets from cache. Good for testing.
-* fragmentsNoBalance [_optional_; default: `false`]: If `true` disables Cooler's balancing.
-* fragments: [BEDPE](https://bedtools.readthedocs.io/en/latest/content/general-usage.html#bedpe-format)-like table of snippet locations. For details see below.
+* **fragmentsServer**: URL to a [HiGlass server](https://github.com/hms-dbmi/higlass-server)
+* **fragmentsPrecision** [_optional_; default: `2`]: Float precision of the raw matrix snippets to be returned by the server
+* **fragmentsDims** [_optional_; default: `22`]: Pixel dimension of the matrix snippets to be returned by the server. Since HiPiler currently only supports squared snippets only one dimension is needed.
+* **fragmentsPadding** [_optional_; default: `0`]: Number of bins used for padding. This only matters when loading domains.
+* **fragmentsNoCache** [_optional_; default: `false`]: If `true` disables loading snippets from cache. Good for testing.
+* **fragmentsNoBalance** [_optional_; default: `false`]: If `true` disables Cooler's balancing.
+* **fragmentsPercentile** [_optional_; default: `100`]: Percentile at which the values are capped.
+* **fragmentsIgnoreDiags** [_optional_; default: `0`]: Number of diagonals that are ignored, i.e., set to zero.
+* **fragments**: [BEDPE](https://bedtools.readthedocs.io/en/latest/content/general-usage.html#bedpe-format)-like table of snippet locations. For details see [below](#bedpe-like-table).
 
 ### BEDPE-like table
 
 Like a simple spreadsheet, the first row of the BEDPE-like location table contains the header. The following columns are required by HiPiler. Examples are in brackets
 
-* chrom1 [_str_, e.g.: 'chr1' or '1']
-* start1 [_int_, e.g.: 0]
-* end1 [_int_, e.g.: 0]
-* strand1 [_str_, _optional_, e.g.: '-', 'minus', 'noncoding', or 'non-coding' for the minus strand; otherwise plus strand is assumed]
-* chrom2 (like `chrom1`)
-* start2 (like `start1`)
-* end2 (like `end1`)
-* strand2 (like `stand1`, _optional_)
-* dataset [_str_, e.g.: 'CQMd6V_cRw6iCI_-Unl3PQ']
-* zoomoutlevel [_int_, e.g.: 0]
+* **chrom1** [_str_, e.g.: 'chr1' or '1']
+* **start1** [_int_, e.g.: 0]
+* **end1** [_int_, e.g.: 0]
+* **strand1** [_str_, _optional_, e.g.: '-', 'minus', 'noncoding', or 'non-coding' for the minus strand; otherwise plus strand is assumed]
+* **chrom2** (like `chrom1`)
+* **start2** (like `start1`)
+* **end2** (like `end1`)
+* **strand2** (like `stand1`, _optional_)
+* **dataset** [_str_, e.g.: 'CQMd6V_cRw6iCI_-Unl3PQ']
+* **zoomoutlevel** [_int_, e.g.: 0]
 
 The `dataset` is the UUID of the Hi-C map where the locations should be extracted. `zoomoutlevel` at which zoom level the snippets should be extracted, i.e., 2^zoomoutlevel * base resolution, e.g., for zoomoutlevel 3 with base resolution 1KB: 2^3 = 8 and 8 * 1KB = 8KB.
 
@@ -60,18 +64,24 @@ The local neighborhood (i.e., the Hi-C map) of snippets are shown in HiGlass. Th
 
 ### Examples
 
-A set of example / demo configurations are [available here](https://gist.github.com/flekschas/8b0163f25fd4ffb067aaba2a595da447).
+A set of example / demo configurations are [available here](https://gist.github.com/flekschas). Look for _HiPiler Example_.
 
 # Import
 
-There are two options to load a configuration:
+There are three options to load a configuration:
 
 1. Drag and drop JSON onto the browser window of HiPiler.
 2. Go to the home page and click on _Select a config_.
+3. You can direct load hosted config files by going to http://hipiler.higlass.io/?config=URL_TO_YOUR_CONFIG, where `URL_TO_YOUR_CONFIG` should point to your config. E.g.: http://hipiler.higlass.io/?config=https://rawgit.com/flekschas/8b0163f25fd4ffb067aaba2a595da447/raw/rao-2014-gm12878-mbol-1kb-mres-chr22-loops.json
 
 # Export
 
-_Coming soon_
+There are two options to export the snippets / pile configuration, including annotations, as JSON:
+
+_Note: You have to be at `/explore` to export anything._
+
+1. Open the snippet's menu by clicking on _More_ at the bottom and then on _Export Piles_.
+2. Hit _CMD + S_.
 
 # Jupyter notebook integration
 
