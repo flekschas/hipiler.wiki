@@ -162,14 +162,15 @@ The table below describes the additional functionality that can be triggered wit
 
 # Keyboard Shortcuts
 
-| Short cut       | Action                                                                    |
-|-----------------|---------------------------------------------------------------------------|
-| _ESC_           | Exit / reject dialog, error notification, leave pile inspection and trash |
-| _ENTER_         | Accept / resolve dialog                                                   |
-| _CMD_ + Z       | Undo                                                                      |
-| _CMD_ + Y       | Redo                                                                      |
-| C               | Toggle between the average and variance cover display.                    |
-| L               | Toggle log transform of snippets.                                         |
-| S               | Toggle between the rectangular lasso and the swipe selection.             |
-| X               | Toggle between the collapsed and expanded snippet menu.                   |
-| Z               | Enable snippet view navigation (i.e., pan and zoom).                      |
+| Short cut       | View       | Action                                                                    |
+|-----------------|------------| --------------------------------------------------------------------------|
+| _ESC_           | _Global_   | Exit / reject dialog, error notification, leave pile inspection and trash |
+| _ENTER_         | _Global_   | Accept / resolve dialog                                                   |
+| _CMD_ + Z       | _Global_   | Undo                                                                      |
+| _CMD_ + Y       | _Global_   | Redo                                                                      |
+| _CMD_ + S       | `/explore` | Save snippets / piles configuration as JSON                               |
+| C               | `/explore` | Toggle between the average and variance cover display.                    |
+| L               | `/explore` | Toggle log transform of snippets.                                         |
+| S               | `/explore` | Toggle between the rectangular lasso and the swipe selection.             |
+| X               | `/explore` | Toggle between the collapsed and expanded snippet menu.                   |
+| Z               | `/explore` | Enable snippet view navigation (i.e., pan and zoom).                      |
