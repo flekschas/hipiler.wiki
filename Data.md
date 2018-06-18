@@ -1,8 +1,23 @@
 This pages describes how to load snippets into HiPiler and extract the location of snippets. It also explains how to load HiPiler in a Jupyter notebook.
 
-# Config file
+# CSV
 
-HiPiler's configuration is specified in JSON and consists of two main parts: one for the snippet location and display and another one for HiGlass. The snippet configuration is stored under `fgm` and HiGlass is configured under `hgl`.
+Using a CSV file is the fastest way to explore annotations. The table should have the following form:
+
+| chrom1 | start1   | end1     | strand1 | chrom2 | start2   | end2     | strand2 | dataset                | zoomOutLevel | server       | coords | pVal  | _group |
+|--------|----------|----------|---------|--------|----------|----------|---------|------------------------|--------------|--------------|--------|-------|--------|
+| str    | int      | int      | str     | str    | int      | int      | str     | str                    | int          | str          | str    | float | str    |
+| 4      | 69285000 | 70075000 | +       | 4      | 69285000 | 70075000 | +       | CQMd6V_cRw6iCI_-Unl3PQ | 0            | //higlass.io | hg19   | 0.001 | A      |
+
+The first row defines the data type and the second row gives an example. The last two columns are optional. After `coords` any additional column that *does not* start with an underscore (e.g., `pVal`) is assumed to be some kind of numerical measurement and can be used to explore the annotations in HiPiler. Any additional column starting *with* an underscore (e.g., `_group`) are assumed to be a categorical attribute of the annotation and can be used for automatic grouping of annotations in HiPiler.
+
+### Examples
+
+A set of example are [available here](https://gist.github.com/flekschas). Look for _HiPiler CSV Example_. A concrete example is available at https://gist.github.com/flekschas/f3ebccf8156af5d22aa0d90e7cbc925f.
+
+# View Config
+
+HiPiler's view config is specified in JSON and consists of two main parts: one for the snippet location and display and another one for HiGlass. The snippet configuration is stored under `fgm` and HiGlass is configured under `hgl`.
 
 This is an example for the snippet configuration:
 
@@ -70,18 +85,20 @@ A set of example / demo configurations are [available here](https://gist.github.
 
 There are three options to load a configuration:
 
-1. Drag and drop JSON onto the browser window of HiPiler.
+1. Drag and drop JSON view config or CSV file onto the browser window of HiPiler.
 2. Go to the home page and click on _Select a config_.
 3. You can direct load hosted config files by going to http://hipiler.higlass.io/?config=URL_TO_YOUR_CONFIG, where `URL_TO_YOUR_CONFIG` should point to your config. E.g.: http://hipiler.higlass.io/?config=https://rawgit.com/flekschas/8b0163f25fd4ffb067aaba2a595da447/raw/rao-2014-gm12878-mbol-1kb-mres-chr22-loops.json
 
 # Export
 
-There are two options to export the snippets / pile configuration, including annotations, as JSON:
+There are two things you can export:
 
-_Note: You have to be at `/explore` to export anything._
+1. The **annotations** you have explored as CSV that have been augmented with grouping and trashing information
+   Open the snippet's menu by clicking on _More_ at the bottom and then on _Export Piles_ or hit _CMD + S_.
+2. The **view config**, which you can send somebody else for exploring the data.
+   Open the snippet's menu by clicking on _More_ at the bottom and then on _Export View_.
 
-1. Open the snippet's menu by clicking on _More_ at the bottom and then on _Export Piles_.
-2. Hit _CMD + S_.
+_Note: You have to be at `/explore` to export something._
 
 # Jupyter notebook integration
 
