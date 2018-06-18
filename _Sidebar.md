@@ -4,7 +4,8 @@
 * [Keyboard Shortcuts](Home#keyboard-shortcuts)
 
 **[Data](Data)**
-* [Config file](Data#config-file)
+* [CSV](Data#config-file)
+* [View Config](Data#config-file)
 * [Import](Data#import)
 * [Export](Data#export)
 * [Jupyter Notebook Integration](Data#jupyter-notebook-integration)
