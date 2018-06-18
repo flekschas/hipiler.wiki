@@ -5,7 +5,7 @@
 
 **[Data](Data)**
 * [CSV](Data#csv)
-* [View Config](Data#view-config-file)
+* [View Config](Data#view-config)
 * [Import](Data#import)
 * [Export](Data#export)
 * [Jupyter Notebook Integration](Data#jupyter-notebook-integration)
