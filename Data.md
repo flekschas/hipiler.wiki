@@ -7,9 +7,11 @@ Using a CSV file is the fastest way to explore annotations. The table should hav
 | chrom1 | start1   | end1     | strand1 | chrom2 | start2   | end2     | strand2 | dataset                | zoomOutLevel | server       | coords | pVal  | _group |
 |--------|----------|----------|---------|--------|----------|----------|---------|------------------------|--------------|--------------|--------|-------|--------|
 | str    | int      | int      | str     | str    | int      | int      | str     | str                    | int          | str          | str    | float | str    |
-| 4      | 69285000 | 70075000 | +       | 4      | 69285000 | 70075000 | +       | CQMd6V_cRw6iCI_-Unl3PQ | 0            | //higlass.io | hg19   | 0.001 | A      |
+| chr4      | 69285000 | 70075000 | +       | chr4      | 69285000 | 70075000 | +       | CQMd6V_cRw6iCI_-Unl3PQ | -1            | //higlass.io | hg19   | 0.001 | A      |
 
-The first row defines the data type and the second row gives an example. The last two columns are optional. After `coords` any additional column that *does not* start with an underscore (e.g., `pVal`) is assumed to be some kind of numerical measurement and can be used to explore the annotations in HiPiler. Any additional column starting *with* an underscore (e.g., `_group`) are assumed to be a categorical attribute of the annotation and can be used for automatic grouping of annotations in HiPiler.
+The first row defines the data type and the second row gives an example. The last two columns are optional. After `coords` any additional column that *does not* start with an underscore (e.g., `pVal`) is assumed to be a numerical measurement and can be used to explore the annotations in HiPiler. Any additional columns starting *with* an underscore (e.g., `_group`) are regarded as a categorical attribute of the annotation and can be used for automatic grouping of annotations in HiPiler.
+
+**HiPiler v1.4 Update:** If you're working with a custom coordinate system it can be handy to also display custom gene annotations on top of the heatmap. To do so specify the name of the gene annotations or the tileset UUID of the gene annotation track in a special column called `_gene_annotations`.
 
 ### Examples
 
@@ -34,9 +36,9 @@ This is an example for the snippet configuration:
     "fragmentsIgnoreDiags": 1,
     "fragments": [
       ["chrom1", "start1", "end1", "strand1", "chrom2", "start2", "end2", "strand2", "dataset", "zoomOutLevel", "size", "distance-to-diagonal", "noise", "_groupA", , "_groupB"],
-      ["22", 17395000, 17400000, "coding", "22", 17535000, 17540000, "coding", "CQMd6V_cRw6iCI_-Unl3PQ", 3, 25000000, 135000, 0.21559968240959723, 1, 1],
-      ["22", 17400000, 17410000, "coding", "22", 17980000, 17990000, "coding", "CQMd6V_cRw6iCI_-Unl3PQ", 3, 100000000, 570000, 0.19905589933149648, 1, 4],
-      ["22", 17650000, 17655000, "coding", "22", 17980000, 17985000, "coding", "CQMd6V_cRw6iCI_-Unl3PQ", 3, 25000000, 325000, 0.14815256212601854, 3, 2],
+      ["chr22", 17395000, 17400000, "coding", "chr22", 17535000, 17540000, "coding", "CQMd6V_cRw6iCI_-Unl3PQ", 3, 25000000, 135000, 0.21559968240959723, 1, 1],
+      ["chr22", 17400000, 17410000, "coding", "chr22", 17980000, 17990000, "coding", "CQMd6V_cRw6iCI_-Unl3PQ", 3, 100000000, 570000, 0.19905589933149648, 1, 4],
+      ["chr22", 17650000, 17655000, "coding", "chr22", 17980000, 17985000, "coding", "CQMd6V_cRw6iCI_-Unl3PQ", 3, 25000000, 325000, 0.14815256212601854, 3, 2],
       ...
     ]
   },
