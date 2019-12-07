@@ -11,7 +11,9 @@ Using a CSV file is the fastest way to explore annotations. The table should hav
 
 The first row defines the data type and the second row gives an example. The last two columns are optional. After `coords` any additional column that *does not* start with an underscore (e.g., `pVal`) is assumed to be a numerical measurement and can be used to explore the annotations in HiPiler. Any additional columns starting *with* an underscore (e.g., `_group`) are regarded as a categorical attribute of the annotation and can be used for automatic grouping of annotations in HiPiler.
 
-**HiPiler v1.4 Update:** If you're working with a custom coordinate system it can be handy to also display custom gene annotations on top of the heatmap. To do so specify the name of the gene annotations or the tileset UUID of the gene annotation track in a special column called `_gene_annotations`.
+**zoomOutLevel:** When working with TADs or other larger and differently-sized structural features it can be best to let HiPiler choose the optimal resolution for cutting out the data. To do so, set `zoomOutLevel` to `-1`.
+
+**Custom Gene Annotations:** Starting with HiPiler `v1.4`, If you're working with a custom coordinate system it can be handy to also display custom gene annotations on top of the heatmap. To do so specify the name of the gene annotations or the tileset UUID of the gene annotation track in a special column called `_gene_annotations`.
 
 ### Examples
 
